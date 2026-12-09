@@ -85,8 +85,6 @@ needed to run the final pipeline:
 -   `local_housing_inspection.py`
 -   `yolo_test.py`
 
-`__pycache__` is generated automatically by Python and does not need to
-be included in the repository.
 
 ### Required source files
 
