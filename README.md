@@ -128,7 +128,7 @@ required.
 
 ``` bash
 git clone https://github.com/hias0710/TrafficLightDetection_PMU_COSC4373_Fall2627
-cd TrafficLightDetector
+cd TrafficLightDetection_PMU_COSC4373_Fall2627
 ```
 
 
