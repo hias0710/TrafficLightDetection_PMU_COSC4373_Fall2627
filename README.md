@@ -127,11 +127,10 @@ required.
 ### 1. Clone the repository
 
 ``` bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/hias0710/TrafficLightDetection_PMU_COSC4373_Fall2627
 cd TrafficLightDetector
 ```
 
-Replace `<YOUR_GITHUB_REPOSITORY_URL>` with your GitHub repository URL.
 
 ### 2. Create a virtual environment
 
